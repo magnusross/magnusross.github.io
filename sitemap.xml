@@ -2,22 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://magnusross.github.io/posts/world-cup-puzzle/</loc>
-    <lastmod>2026-07-14T00:00:00+00:00</lastmod>
+    <loc>https://magnusross.github.io/posts/acequia/</loc>
+    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://magnusross.github.io/</loc>
+    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://magnusross.github.io/tags/personal/</loc>
+    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://magnusross.github.io/posts/</loc>
+    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://magnusross.github.io/tags/</loc>
+    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://magnusross.github.io/posts/world-cup-puzzle/</loc>
     <lastmod>2026-07-14T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://magnusross.github.io/tags/maths/</loc>
     <lastmod>2026-07-14T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://magnusross.github.io/posts/</loc>
-    <lastmod>2026-07-14T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://magnusross.github.io/tags/probability/</loc>
-    <lastmod>2026-07-14T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://magnusross.github.io/tags/</loc>
     <lastmod>2026-07-14T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://magnusross.github.io/tags/machine-learning/</loc>
@@ -60,9 +66,6 @@
     <lastmod>2025-11-14T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://magnusross.github.io/posts/cape-wrath-podcast/</loc>
-    <lastmod>2025-10-13T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://magnusross.github.io/tags/personal/</loc>
     <lastmod>2025-10-13T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://magnusross.github.io/tags/running/</loc>
